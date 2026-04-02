@@ -1,0 +1,19 @@
+/wine_sample.csv
+
+# Virtual environment
+myenv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database / MLflow
+mlflow.db
+
+# Swap files
+*.swp
+
+# Notebook checkpoints
+.ipynb_checkpoints/
